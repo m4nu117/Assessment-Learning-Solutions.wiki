@@ -1,8 +1,11 @@
 Model & Index
 
-* [Resources](Resources)
+* [Resources](./Resources)
 
 ----
 Check List
-* [List](List)
-* [Testing Mode](Testing Mode)
+* [List](./List)
+----
+
+Tests
+* [Testing Mode](./Testing%20Mode)
