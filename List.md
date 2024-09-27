@@ -1,6 +1,6 @@
 | Tarea                                         | Checking|
 |-----------------------------------------------|------------------|
-| Inicializar el proyecto con Create React App  | - [ ]            |
+| Inicializar el proyecto con Create React App  | - [DONE]            |
 | Configurar el repositorio Git                 | - [ DONE]            |
 | Crear el primer componente                     | - [ DONE]            |
 | Agregar estilos CSS                           | - [DONE ]            |
